@@ -15,7 +15,7 @@ It also tracks your attempts and shows a proximity bar to show how close your gu
 ---
 
 ## 🚀 Live Demo
-👉 (Add GitHub Pages link here later)
+👉 https://warunaslfi.github.io/JS-Guessing-Game-With-Progress/
 
 ---
 
